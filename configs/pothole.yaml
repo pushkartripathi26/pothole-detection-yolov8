@@ -1,0 +1,8 @@
+path: .  
+
+train: dataset_sample/train/images
+val: dataset_sample/valid/images
+test: dataset_sample/test/images
+
+nc: 1
+names: ['pothole']

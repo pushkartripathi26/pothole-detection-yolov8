@@ -1,0 +1,5 @@
+# Ignore large/unnecessary files
+runs/
+__pycache__/
+*.pyc
+dataset_full/
