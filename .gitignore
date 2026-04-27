@@ -3,3 +3,4 @@ runs/
 __pycache__/
 *.pyc
 dataset_full/
+.DS_Store
