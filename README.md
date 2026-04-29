@@ -1,20 +1,13 @@
-# Pothole Detection using YOLOv8
+# 🚀 Pothole Detection using YOLOv8
 
 ## Features
-- Detect potholes in images
-- Custom trained YOLOv8 model
+- Real-time pothole detection (webcam)
+- Flask web interface
+- YOLOv8 trained model
 
 ## Setup
+
+```bash
+git clone https://github.com/pushkartripathi26/pothole-detection-yolov8.git
+cd pothole-detection-yolov8
 pip install -r requirements.txt
-
-## Run
-python3 scripts/predict.py
-
-## Dataset
-(Add Drive link)
-
-## Model
-(Add Drive link)
-
-## Contributors
-- Your Name
